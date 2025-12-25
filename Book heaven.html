@@ -1,0 +1,76 @@
+# Book Paradise
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Paradise</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 50px;
+            background-color: #4a90e2;
+            color: white;
+        }
+        .content {
+            margin: 20px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #4a90e2;
+            color: white;
+        }
+        a {
+            color: #4a90e2;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Book Paradise</h1>
+    <p>Your gateway to a world of books</p>
+</header>
+
+<div class="content">
+    <h2>Explore Our Collection</h2>
+    <p>Discover a wide range of books across various genres. Whether you are looking for fiction, non-fiction, or academic texts, we have something for everyone.</p>
+    
+    <h2>Subscribe to Our Newsletter</h2>
+    <p>Stay updated with the latest arrivals and special offers. <a href="#subscribe">Click here to subscribe!</a></p>
+</div>
+
+<footer>
+    <p>&copy; 2023 Book Paradise. All rights reserved.</p>
+    <p><a href="#contact">Contact Us</a> | <a href="#about">About Us</a></p>
+</footer>
+
+</body>
+</html>
+
+
+<section id="contact">
+            <h2>Contact Us</h2>
+            <form action="submit_form.php" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required="">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required="">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required=""></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
